@@ -1,0 +1,21 @@
+{
+  "rows_utc_stamped_raw": 102224,
+  "rows_utc_date_or_night_flag_would_be_wrong": 17710,
+  "rows_non_canonical_city": 102359,
+  "distinct_city_spellings": 13,
+  "rows_unmapped_city": 0,
+  "duplicate_rows": 3702,
+  "duplicate_groups_with_conflicting_values": 0,
+  "exact_duplicate_surplus_rows": 1133,
+  "test_rows_raw": 917,
+  "test_rows_after_dedup": 900,
+  "refund_rows": 10005,
+  "refunds_without_delivered_parent": 0,
+  "refunds_larger_than_order": 0,
+  "refunds_stamped_in_other_day_night_bucket": 4303,
+  "cancelled_rows": 8661,
+  "delivered_rows_missing_minutes": 0,
+  "orders_without_experiment_group": 0,
+  "night_orders_from_non_night_store": 0,
+  "night_orders_before_launch": 0
+}

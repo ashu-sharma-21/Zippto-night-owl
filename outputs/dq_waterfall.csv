@@ -1,0 +1,6 @@
+step,rows_before,rows_after,rows_affected
+Raw rows,340249,340249,0
+Remove duplicate rows,340249,336547,3702
+Remove test orders,336547,335647,900
+Move refund rows onto parent order,335647,325642,10005
+Exclude cancelled orders,325642,316981,8661

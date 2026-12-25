@@ -1,0 +1,27 @@
+{
+  "novelty": {
+    "slope_lift_per_week": -0.040272549330501915,
+    "slope_p": 0.0026917728056055786,
+    "early_minus_late_did": 0.04438988734802288,
+    "did_low": 0.03299100501890151,
+    "did_high": 0.055788769677144245,
+    "did_p": 2.347921843834108e-14,
+    "lift_weeks_5_to_8": [
+      0.07459495589923448,
+      0.023844005120893463,
+      0.12786158190937158
+    ],
+    "lift_weeks_7_to_8": [
+      0.036650202281824695,
+      -0.022356245960623244,
+      0.0992180305461905
+    ]
+  },
+  "city_interaction_p": 0.3194963029793513,
+  "forecast_model": "Poisson: city + weekday + log-week decay",
+  "mde_night_orders_relative_80pct_power": 0.06127536487641222,
+  "night_orders_losing_money_before_store": {
+    "control": 0.03289425270439326,
+    "free_delivery": 0.22502221657991622
+  }
+}

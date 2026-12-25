@@ -1,0 +1,5 @@
+model,mape,bias
+Poisson: city + weekday,0.08604371889532482,0.043302838376728436
+Poisson: city + weekday + log-week decay,0.07683852027880243,-0.009757302883655172
+"Poisson: city + weekday, last 4 weeks only",0.08215772988410587,0.02223786066150546
+Benchmark: same weekday two weeks earlier,0.1014363223627588,0.009852216748768461
